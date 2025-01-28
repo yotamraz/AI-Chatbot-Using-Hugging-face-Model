@@ -103,9 +103,6 @@ Dependencies include:
 - Implement advanced NLP tasks like summarization, sentiment analysis, and Q&A.
 - Enhance chatbot responses with context-aware interactions.
 
-## License
-This project is licensed under the MIT License. See the `LICENSE` file for more details.
-
 ## Contributing
 Contributions are welcome! Feel free to fork this repository and submit a pull request with your improvements.
 
