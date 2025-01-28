@@ -2,8 +2,6 @@
 A simple AI-powered chatbot built with Streamlit and Hugging Face models for text and code generation.
 [Repository](https://github.com/RevanthKumar66/AI-Chatbot-Using-Hugging-face-Model)
 
-# AI Chatbot using Hugging Face Models
-
 This project implements a simple interactive AI chatbot built with Streamlit. It uses Hugging Face models for text generation and code generation, allowing users to input prompts and receive intelligent responses. The chatbot interface is user-friendly and customizable.
 
 ## Features
